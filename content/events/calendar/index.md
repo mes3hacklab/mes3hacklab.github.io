@@ -12,3 +12,4 @@
 |2026-10-09 | ritrovo-hacklab | 19:30 | 23:30 | TUTTINPIEDI - Piazza a.Canova, 2, 30173 Venezia VE |
 |2026-10-23 | ritrovo-hacklab | 19:30 | 23:30 | TUTTINPIEDI - Piazza a.Canova, 2, 30173 Venezia VE |
 |2026-11-06 | hacklab-in-venice-1 | 19:00 | 23:00 | ABOUT - Lista Vechia dei Bari, 1166, 30135 Venezia VE |
+|2026-12-04 | ritrovo-hacklab | 19:30 | 23:30 | TUTTINPIEDI - Piazza a.Canova, 2, 30173 Venezia VE |
